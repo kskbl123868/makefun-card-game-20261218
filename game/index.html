@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Duel — Cards of the Ashen Court</title>
+<link rel="stylesheet" href="css/table.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand"><span id="brand-mark">▲</span> EMBERFALL DUEL</div>
+    <div id="round-banner">Round <b id="round-num">1</b></div>
+    <div id="top-actions">
+      <button id="help-btn" class="chip-btn" title="How to play (H)">? Help</button>
+      <button id="sound-btn" class="chip-btn" title="Toggle sound (M)">♪ Sound on</button>
+      <button id="restart-btn" class="chip-btn" title="Restart duel (R)">↻ Restart</button>
+    </div>
+  </header>
+
+  <section id="enemy-zone" class="zone">
+    <div id="enemy-panel" class="fighter-panel"></div>
+    <div id="enemy-hand" class="hand hand-small" aria-label="Opponent hand"></div>
+    <div id="enemy-deck" class="deck-pile"></div>
+  </section>
+
+  <section id="mid-zone">
+    <div id="board-enemy" class="board-row" aria-label="Cards the Warden played"></div>
+    <div id="center-strip">
+      <div id="intent-banner"></div>
+      <div id="resonance-banner" class="hidden"></div>
+      <div id="battle-log"></div>
+    </div>
+    <div id="board-player" class="board-row" aria-label="Cards you played"></div>
+  </section>
+
+  <section id="player-zone" class="zone">
+    <div id="player-panel" class="fighter-panel"></div>
+    <div id="player-hand" class="hand hand-big" aria-label="Your hand"></div>
+    <div id="player-controls">
+      <div id="energy-orbs" title="Energy"></div>
+      <button id="end-turn-btn">End Turn<br><small>Space</small></button>
+      <div id="player-deck" class="deck-pile"></div>
+    </div>
+  </section>
+
+  <div id="floaters"></div>
+  <div id="overlay" class="hidden"></div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
